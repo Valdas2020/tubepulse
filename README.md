@@ -27,7 +27,7 @@ YouTube Competitor Analytics MVP — paste a channel URL, instantly see which vi
 ### 1. Clone and install
 
 ```bash
-git clone <repo>
+git clone https://github.com/Valdas2020/tubepulse/
 cd tubepulse
 npm install
 ```
@@ -93,7 +93,19 @@ npx vercel --prod
 # Set YOUTUBE_API_KEY in Vercel dashboard → Project → Settings → Environment Variables
 ```
 
-## AI Tools Used
+## AI-Native Development Workflow
 
-- **Claude (Anthropic)** — full code generation, architecture, component design, UI polish
-- Stack: Next.js 14 App Router, Tailwind CSS, Recharts, YouTube Data API v3
+This project was built using an AI-first development approach:
+
+- **Claude Code (CLI)** — primary development environment for architecture, 
+  component generation, and iterative debugging
+- **Abacus ChatLLM / RouteLLM** — product strategy, feature prioritization, 
+  and code review layer
+- **Approach:** Rapid prompt → build → test → iterate cycles. 
+  Full MVP shipped in under 6 hours from brief to deployed product.
+- **What AI accelerated:** boilerplate elimination, API integration, 
+  responsive UI, trending algorithm design
+- **What remained human:** product decisions, UX judgment, feature prioritization, 
+  and knowing when to stop adding features
+
+Stack: Next.js 14 App Router · Tailwind CSS · Recharts · YouTube Data API v3
