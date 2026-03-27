@@ -91,7 +91,7 @@ video.trendingLevel =
 ```bash
 npx vercel --prod
 # Set YOUTUBE_API_KEY in Vercel dashboard → Project → Settings → Environment Variables
-```
+``
 
 ## AI-Native Development Workflow
 
